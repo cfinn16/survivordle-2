@@ -1,0 +1,57 @@
+[
+  {
+    "id": "fake-alpha",
+    "name": "Placeholder Alpha",
+    "aliases": ["Alpha Testcase"],
+    "gender": "F",
+    "debutSeason": 3,
+    "seasons": [3, 9],
+    "bestFinish": 1,
+    "immunityWins": 4,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "fake-bravo",
+    "name": "Placeholder Bravo",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 5,
+    "seasons": [5],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "fake-charlie",
+    "name": "Placeholder Charlie",
+    "aliases": ["Chuck Fakename"],
+    "gender": "NB",
+    "debutSeason": 9,
+    "seasons": [9],
+    "bestFinish": 3,
+    "immunityWins": 2,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "fake-delta",
+    "name": "Placeholder Delta",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 12,
+    "seasons": [12, 15, 20],
+    "bestFinish": 2,
+    "immunityWins": 5,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "fake-echo",
+    "name": "Zoë Placeholder-Echo",
+    "aliases": ["Echo"],
+    "gender": "M",
+    "debutSeason": 15,
+    "seasons": [15],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  }
+]
