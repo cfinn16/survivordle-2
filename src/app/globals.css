@@ -1,12 +1,28 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --border: #c8c8c8;
+  --highlight: #ececec;
+  --error: #b3261e;
+
+  --match-bg: #2e7d32;
+  --match-fg: #ffffff;
+  --close-bg: #f2c94c;
+  --close-fg: #1f1f1f;
+  --miss-bg: #d9d9d9;
+  --miss-fg: #1f1f1f;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --border: #3a3a3a;
+    --highlight: #262626;
+    --error: #f2b8b5;
+
+    --miss-bg: #3a3a3a;
+    --miss-fg: #ededed;
     color-scheme: dark;
   }
 }
@@ -22,4 +38,17 @@ body {
   color: var(--foreground);
   background: var(--background);
   font-family: system-ui, sans-serif;
+}
+
+/* Hidden visually but still read by screen readers. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }

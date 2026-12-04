@@ -1,0 +1,48 @@
+.scroller {
+  overflow-x: auto;
+}
+
+.grid {
+  border-collapse: separate;
+  border-spacing: 4px;
+  font-size: 0.875rem;
+}
+
+.grid th {
+  font-weight: 600;
+  padding: 4px 8px;
+  white-space: nowrap;
+}
+
+.name {
+  text-align: left;
+}
+
+.cell {
+  min-width: 4.5rem;
+  padding: 8px;
+  border-radius: 4px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.hint {
+  display: block;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.match {
+  background: var(--match-bg);
+  color: var(--match-fg);
+}
+
+.close {
+  background: var(--close-bg);
+  color: var(--close-fg);
+}
+
+.miss {
+  background: var(--miss-bg);
+  color: var(--miss-fg);
+}
