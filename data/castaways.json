@@ -1,57 +1,10063 @@
 [
   {
-    "id": "fake-alpha",
-    "name": "Placeholder Alpha",
-    "aliases": ["Alpha Testcase"],
+    "id": "bb-andersen",
+    "name": "B.B. Andersen",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 1,
+    "seasons": [
+      1
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 64
+  },
+  {
+    "id": "colleen-haskell",
+    "name": "Colleen Haskell",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 1,
+    "seasons": [
+      1
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "dirk-been",
+    "name": "Dirk Been",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 1,
+    "seasons": [
+      1
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "gervase-peterson",
+    "name": "Gervase Peterson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 1,
+    "seasons": [
+      1,
+      27
+    ],
+    "bestFinish": 3,
+    "immunityWins": 2,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "greg-buis",
+    "name": "Greg Buis",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 1,
+    "seasons": [
+      1
+    ],
+    "bestFinish": 9,
+    "immunityWins": 1,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "gretchen-cordy",
+    "name": "Gretchen Cordy",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 1,
+    "seasons": [
+      1
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "jenna-lewis-dougherty",
+    "name": "Jenna Lewis-Dougherty",
+    "aliases": [
+      "Jenna L."
+    ],
+    "gender": "F",
+    "debutSeason": 1,
+    "seasons": [
+      1,
+      8,
+      50
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "joel-klug",
+    "name": "Joel Klug",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 1,
+    "seasons": [
+      1
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "kelly-wiglesworth",
+    "name": "Kelly Wiglesworth",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 1,
+    "seasons": [
+      1,
+      31
+    ],
+    "bestFinish": 2,
+    "immunityWins": 4,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "ramona-gray",
+    "name": "Ramona Gray",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 1,
+    "seasons": [
+      1
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "richard-hatch",
+    "name": "Richard Hatch",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 1,
+    "seasons": [
+      1,
+      8
+    ],
+    "bestFinish": 1,
+    "immunityWins": 1,
+    "ageAtDebut": 39
+  },
+  {
+    "id": "rudy-boesch",
+    "name": "Rudy Boesch",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 1,
+    "seasons": [
+      1,
+      8
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 72
+  },
+  {
+    "id": "sean-kenniff",
+    "name": "Sean Kenniff",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 1,
+    "seasons": [
+      1
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "sonja-christopher",
+    "name": "Sonja Christopher",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 1,
+    "seasons": [
+      1
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 63
+  },
+  {
+    "id": "stacey-stillman",
+    "name": "Stacey Stillman",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 1,
+    "seasons": [
+      1
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "susan-hawk",
+    "name": "Susan Hawk",
+    "aliases": [
+      "Sue"
+    ],
+    "gender": "F",
+    "debutSeason": 1,
+    "seasons": [
+      1,
+      8
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "alicia-calaway",
+    "name": "Alicia Calaway",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 2,
+    "seasons": [
+      2,
+      8
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "amber-mariano",
+    "name": "Amber Mariano",
+    "aliases": [
+      "Amber Brkich"
+    ],
+    "gender": "F",
+    "debutSeason": 2,
+    "seasons": [
+      2,
+      8,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 1,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "colby-donaldson",
+    "name": "Colby Donaldson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 2,
+    "seasons": [
+      2,
+      8,
+      20,
+      50
+    ],
+    "bestFinish": 2,
+    "immunityWins": 5,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "debb-eaton",
+    "name": "Debb Eaton",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 2,
+    "seasons": [
+      2
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "elisabeth-filarski",
+    "name": "Elisabeth Filarski",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 2,
+    "seasons": [
+      2
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "jeff-varner",
+    "name": "Jeff Varner",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 2,
+    "seasons": [
+      2,
+      31,
+      34
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "jerri-manthey",
+    "name": "Jerri Manthey",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 2,
+    "seasons": [
+      2,
+      8,
+      20
+    ],
+    "bestFinish": 4,
+    "immunityWins": 1,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "keith-famie",
+    "name": "Keith Famie",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 2,
+    "seasons": [
+      2
+    ],
+    "bestFinish": 3,
+    "immunityWins": 2,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "kel-gleason",
+    "name": "Kel Gleason",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 2,
+    "seasons": [
+      2
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "kimmi-kappenberg",
+    "name": "Kimmi Kappenberg",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 2,
+    "seasons": [
+      2,
+      31
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "maralyn-hershey",
+    "name": "Maralyn Hershey",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 2,
+    "seasons": [
+      2
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 51
+  },
+  {
+    "id": "michael-skupin",
+    "name": "Michael Skupin",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 2,
+    "seasons": [
+      2,
+      25
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "mitchell-olson",
+    "name": "Mitchell Olson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 2,
+    "seasons": [
+      2
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "nick-brown",
+    "name": "Nick Brown",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 2,
+    "seasons": [
+      2
+    ],
+    "bestFinish": 7,
+    "immunityWins": 1,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "rodger-bingham",
+    "name": "Rodger Bingham",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 2,
+    "seasons": [
+      2
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 53
+  },
+  {
+    "id": "tina-wesson",
+    "name": "Tina Wesson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 2,
+    "seasons": [
+      2,
+      8,
+      27
+    ],
+    "bestFinish": 1,
+    "immunityWins": 0,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "brandon-quinton",
+    "name": "Brandon Quinton",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "carl-bilancione",
+    "name": "Carl Bilancione",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "clarence-black",
+    "name": "Clarence Black",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "diane-ogden",
+    "name": "Diane Ogden",
+    "aliases": [],
     "gender": "F",
     "debutSeason": 3,
-    "seasons": [3, 9],
+    "seasons": [
+      3
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "ethan-zohn",
+    "name": "Ethan Zohn",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 3,
+    "seasons": [
+      3,
+      8,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 1,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "frank-garrison",
+    "name": "Frank Garrison",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 43
+  },
+  {
+    "id": "jessie-camacho",
+    "name": "Jessie Camacho",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "kelly-goldsmith",
+    "name": "Kelly Goldsmith",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "kim-johnson",
+    "name": "Kim Johnson",
+    "aliases": [
+      "Kim J."
+    ],
+    "gender": "F",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 56
+  },
+  {
+    "id": "kim-powers",
+    "name": "Kim Powers",
+    "aliases": [
+      "Kim P."
+    ],
+    "gender": "F",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "lex-van-den-berghe",
+    "name": "Lex van den Berghe",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 3,
+    "seasons": [
+      3,
+      8
+    ],
+    "bestFinish": 3,
+    "immunityWins": 3,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "linda-spencer",
+    "name": "Linda Spencer",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "lindsey-richter",
+    "name": "Lindsey Richter",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "silas-gaither",
+    "name": "Silas Gaither",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "teresa-cooper",
+    "name": "Teresa Cooper",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 3,
+    "seasons": [
+      3
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "tom-buchanan",
+    "name": "Tom Buchanan",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 3,
+    "seasons": [
+      3,
+      8
+    ],
+    "bestFinish": 4,
+    "immunityWins": 2,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "gabriel-cade",
+    "name": "Gabriel Cade",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "gina-crews",
+    "name": "Gina Crews",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "hunter-ellis",
+    "name": "Hunter Ellis",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "john-carroll",
+    "name": "John Carroll",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "kathy-vavrick-obrien",
+    "name": "Kathy Vavrick-O'Brien",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 4,
+    "seasons": [
+      4,
+      8
+    ],
+    "bestFinish": 3,
+    "immunityWins": 3,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "neleh-dennis",
+    "name": "Neleh Dennis",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "paschal-english",
+    "name": "Paschal English",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 56
+  },
+  {
+    "id": "patricia-jackson",
+    "name": "Patricia Jackson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 49
+  },
+  {
+    "id": "peter-harkey",
+    "name": "Peter Harkey",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "rob-mariano",
+    "name": "Rob Mariano",
+    "aliases": [
+      "Boston Rob"
+    ],
+    "gender": "M",
+    "debutSeason": 4,
+    "seasons": [
+      4,
+      8,
+      20,
+      22,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 7,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "robert-decanio",
+    "name": "Robert DeCanio",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "sarah-jones",
+    "name": "Sarah Jones",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "sean-rector",
+    "name": "Sean Rector",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "tammy-leitner",
+    "name": "Tammy Leitner",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 7,
+    "immunityWins": 2,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "vecepia-towery",
+    "name": "Vecepia Towery",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 1,
+    "immunityWins": 2,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "zoe-zanidakis",
+    "name": "Zoe Zanidakis",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 4,
+    "seasons": [
+      4
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "brian-heidik",
+    "name": "Brian Heidik",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 1,
+    "immunityWins": 3,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "clay-jordan",
+    "name": "Clay Jordan",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "erin-collins",
+    "name": "Erin Collins",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "ghandia-johnson",
+    "name": "Ghandia Johnson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "helen-glover",
+    "name": "Helen Glover",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 4,
+    "immunityWins": 1,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "jake-billingsley",
+    "name": "Jake Billingsley",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 60
+  },
+  {
+    "id": "jan-gentry",
+    "name": "Jan Gentry",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 53
+  },
+  {
+    "id": "jed-hildebrand",
+    "name": "Jed Hildebrand",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "john-raymond",
+    "name": "John Raymond",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "ken-stafford",
+    "name": "Ken Stafford",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "penny-ramsey",
+    "name": "Penny Ramsey",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "robert-zbacnik",
+    "name": "Robert Zbacnik",
+    "aliases": [
+      "Robb"
+    ],
+    "gender": "M",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "shii-ann-huang",
+    "name": "Shii Ann Huang",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 5,
+    "seasons": [
+      5,
+      8
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "stephanie-dill",
+    "name": "Stephanie Dill",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "tanya-vance",
+    "name": "Tanya Vance",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "ted-rogers-jr",
+    "name": "Ted Rogers Jr.",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 5,
+    "seasons": [
+      5
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "alex-bell",
+    "name": "Alex Bell",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "butch-lockley",
+    "name": "Butch Lockley",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 50
+  },
+  {
+    "id": "christy-smith",
+    "name": "Christy Smith",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "daniel-lue",
+    "name": "Daniel Lue",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "dave-johnson",
+    "name": "Dave Johnson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "deena-bennett",
+    "name": "Deena Bennett",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 8,
+    "immunityWins": 1,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "heidi-strobel",
+    "name": "Heidi Strobel",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "janet-koth",
+    "name": "Janet Koth",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "jeanne-hebert",
+    "name": "Jeanne Hebert",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "jenna-morasca",
+    "name": "Jenna Morasca",
+    "aliases": [
+      "Jenna M."
+    ],
+    "gender": "F",
+    "debutSeason": 6,
+    "seasons": [
+      6,
+      8
+    ],
+    "bestFinish": 1,
+    "immunityWins": 4,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "joanna-ward",
+    "name": "JoAnna Ward",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "matthew-von-ertfelda",
+    "name": "Matthew von Ertfelda",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "rob-cesternino",
+    "name": "Rob Cesternino",
+    "aliases": [
+      "Rob C."
+    ],
+    "gender": "M",
+    "debutSeason": 6,
+    "seasons": [
+      6,
+      8
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "roger-sexton",
+    "name": "Roger Sexton",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 56
+  },
+  {
+    "id": "ryan-aiken",
+    "name": "Ryan Aiken",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "shawna-mitchell",
+    "name": "Shawna Mitchell",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 6,
+    "seasons": [
+      6
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "andrew-savage",
+    "name": "Andrew Savage",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 7,
+    "seasons": [
+      7,
+      31
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 39
+  },
+  {
+    "id": "burton-roberts",
+    "name": "Burton Roberts",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 5,
+    "immunityWins": 2,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "christa-hastie",
+    "name": "Christa Hastie",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "darrah-johnson",
+    "name": "Darrah Johnson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 4,
+    "immunityWins": 3,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "jon-dalton",
+    "name": "Jon Dalton",
+    "aliases": [
+      "Jonny Fairplay"
+    ],
+    "gender": "M",
+    "debutSeason": 7,
+    "seasons": [
+      7,
+      16
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "lillian-morris",
+    "name": "Lillian Morris",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 51
+  },
+  {
+    "id": "michelle-tesauro",
+    "name": "Michelle Tesauro",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "nicole-delma",
+    "name": "Nicole Delma",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "osten-taylor",
+    "name": "Osten Taylor",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "rupert-boneham",
+    "name": "Rupert Boneham",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 7,
+    "seasons": [
+      7,
+      8,
+      20,
+      27
+    ],
+    "bestFinish": 4,
+    "immunityWins": 1,
+    "ageAtDebut": 39
+  },
+  {
+    "id": "ryan-opray",
+    "name": "Ryan Opray",
+    "aliases": [
+      "Ryan O."
+    ],
+    "gender": "M",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "ryan-shoulders",
+    "name": "Ryan Shoulders",
+    "aliases": [
+      "Ryan S."
+    ],
+    "gender": "M",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "sandra-diaz-twine",
+    "name": "Sandra Diaz-Twine",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 7,
+    "seasons": [
+      7,
+      20,
+      34,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "shawn-cohen",
+    "name": "Shawn Cohen",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "tijuana-bradley",
+    "name": "Tijuana Bradley",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "trish-dunn",
+    "name": "Trish Dunn",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 7,
+    "seasons": [
+      7
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "ami-cusack",
+    "name": "Ami Cusack",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 9,
+    "seasons": [
+      9,
+      16
+    ],
+    "bestFinish": 6,
+    "immunityWins": 2,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "brady-finta",
+    "name": "Brady Finta",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "brook-geraghty",
+    "name": "Brook Geraghty",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "chris-daugherty",
+    "name": "Chris Daugherty",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 1,
+    "immunityWins": 3,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "dolly-neely",
+    "name": "Dolly Neely",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "eliza-orlins",
+    "name": "Eliza Orlins",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 9,
+    "seasons": [
+      9,
+      16
+    ],
+    "bestFinish": 4,
+    "immunityWins": 1,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "james-crittenden",
+    "name": "James Crittenden",
+    "aliases": [
+      "Chad"
+    ],
+    "gender": "M",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "john-kenney",
+    "name": "John Kenney",
+    "aliases": [
+      "John K."
+    ],
+    "gender": "M",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "john-palyok",
+    "name": "John Palyok",
+    "aliases": [
+      "John P."
+    ],
+    "gender": "M",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "julie-berry",
+    "name": "Julie Berry",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "lea-masters",
+    "name": "Lea Masters",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 9,
+    "immunityWins": 1,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "leann-slaby",
+    "name": "Leann Slaby",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "lisa-keiffer",
+    "name": "Lisa Keiffer",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "mia-galeotalanza",
+    "name": "Mia Galeotalanza",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "rory-freeman",
+    "name": "Rory Freeman",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "scout-cloud-lee",
+    "name": "Scout Cloud Lee",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 59
+  },
+  {
+    "id": "travis-sampson",
+    "name": "Travis Sampson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "twila-tanner",
+    "name": "Twila Tanner",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 9,
+    "seasons": [
+      9
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "angie-jakusz",
+    "name": "Angie Jakusz",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "ashlee-ashby",
+    "name": "Ashlee Ashby",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "bobby-jon-drinkard",
+    "name": "Bobby Jon Drinkard",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 10,
+    "seasons": [
+      10,
+      11
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "caryn-groedel",
+    "name": "Caryn Groedel",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "coby-archa",
+    "name": "Coby Archa",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "gregg-carey",
+    "name": "Gregg Carey",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "ian-rosenberger",
+    "name": "Ian Rosenberger",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 3,
+    "immunityWins": 3,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "ibrehem-rahman",
+    "name": "Ibrehem Rahman",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "james-miller",
+    "name": "James Miller",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "janu-tornell",
+    "name": "Janu Tornell",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 39
+  },
+  {
+    "id": "jeff-wilson",
+    "name": "Jeff Wilson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "jennifer-lyon",
+    "name": "Jennifer Lyon",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "jolanda-jones",
+    "name": "Jolanda Jones",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 18,
+    "immunityWins": 1,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "jonathan-libby",
+    "name": "Jonathan Libby",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 20,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "katie-gallagher",
+    "name": "Katie Gallagher",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 2,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "kimberly-mullen",
+    "name": "Kimberly Mullen",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "stephenie-lagrossa-kendrick",
+    "name": "Stephenie LaGrossa Kendrick",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 10,
+    "seasons": [
+      10,
+      11,
+      20,
+      50
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "tom-westman",
+    "name": "Tom Westman",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 10,
+    "seasons": [
+      10,
+      20
+    ],
+    "bestFinish": 1,
+    "immunityWins": 5,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "wanda-shirk",
+    "name": "Wanda Shirk",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 55
+  },
+  {
+    "id": "willard-smith",
+    "name": "Willard Smith",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 10,
+    "seasons": [
+      10
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 56
+  },
+  {
+    "id": "amy-ohara",
+    "name": "Amy O'Hara",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 39
+  },
+  {
+    "id": "blake-towsley",
+    "name": "Blake Towsley",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "brandon-bellinger",
+    "name": "Brandon Bellinger",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "brian-corridan",
+    "name": "Brian Corridan",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "brianna-varela",
+    "name": "Brianna Varela",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "brooke-struck",
+    "name": "Brooke Struck",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "cindy-hall",
+    "name": "Cindy Hall",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "danni-boatwright",
+    "name": "Danni Boatwright",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 11,
+    "seasons": [
+      11,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 2,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "gary-hogeboom",
+    "name": "Gary Hogeboom",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 7,
+    "immunityWins": 1,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "jamie-newton",
+    "name": "Jamie Newton",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 8,
+    "immunityWins": 1,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "jim-lynch",
+    "name": "Jim Lynch",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 63
+  },
+  {
+    "id": "judd-sergeant",
+    "name": "Judd Sergeant",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "lydia-morales",
+    "name": "Lydia Morales",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "margaret-bobonich",
+    "name": "Margaret Bobonich",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 43
+  },
+  {
+    "id": "morgan-mcdevitt",
+    "name": "Morgan McDevitt",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "rafe-judkins",
+    "name": "Rafe Judkins",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 11,
+    "seasons": [
+      11
+    ],
+    "bestFinish": 3,
+    "immunityWins": 4,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "aras-baskauskas",
+    "name": "Aras Baskauskas",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 12,
+    "seasons": [
+      12,
+      27
+    ],
+    "bestFinish": 1,
+    "immunityWins": 1,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "austin-carty",
+    "name": "Austin Carty",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "bobby-mason",
+    "name": "Bobby Mason",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "bruce-kanegai",
+    "name": "Bruce Kanegai",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 57
+  },
+  {
+    "id": "cirie-fields",
+    "name": "Cirie Fields",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 12,
+    "seasons": [
+      12,
+      16,
+      20,
+      34,
+      50
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "courtney-marit",
+    "name": "Courtney Marit",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "dan-barry",
+    "name": "Dan Barry",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 51
+  },
+  {
+    "id": "danielle-dilorenzo",
+    "name": "Danielle DiLorenzo",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 12,
+    "seasons": [
+      12,
+      20
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "melinda-hyder",
+    "name": "Melinda Hyder",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "misty-giles",
+    "name": "Misty Giles",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "nick-stanbury",
+    "name": "Nick Stanbury",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "ruth-marie-milliman",
+    "name": "Ruth Marie Milliman",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 48
+  },
+  {
+    "id": "sally-schumann",
+    "name": "Sally Schumann",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "shane-powers",
+    "name": "Shane Powers",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "terry-deitz",
+    "name": "Terry Deitz",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 12,
+    "seasons": [
+      12,
+      31
+    ],
+    "bestFinish": 3,
+    "immunityWins": 5,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "tina-scheer",
+    "name": "Tina Scheer",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 12,
+    "seasons": [
+      12
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "adam-gentry",
+    "name": "Adam Gentry",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "anh-tuan-bui",
+    "name": "Anh-Tuan Bui",
+    "aliases": [
+      "Cao Boi"
+    ],
+    "gender": "M",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "brad-virata",
+    "name": "Brad Virata",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "candice-cody",
+    "name": "Candice Cody",
+    "aliases": [
+      "Candice Woodcock"
+    ],
+    "gender": "F",
+    "debutSeason": 13,
+    "seasons": [
+      13,
+      20,
+      27
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "cecilia-mansilla",
+    "name": "Cecilia Mansilla",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "cristina-coria",
+    "name": "Cristina Coria",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "jenny-guzon-bae",
+    "name": "Jenny Guzon-Bae",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "jessica-smith",
+    "name": "Jessica Smith",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "john-calderon",
+    "name": "John Calderon",
+    "aliases": [
+      "J.P."
+    ],
+    "gender": "M",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "jonathan-penner",
+    "name": "Jonathan Penner",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 13,
+    "seasons": [
+      13,
+      16,
+      25
+    ],
+    "bestFinish": 7,
+    "immunityWins": 1,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "nathan-gonzalez",
+    "name": "Nathan Gonzalez",
+    "aliases": [
+      "Nate"
+    ],
+    "gender": "M",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "oscar-lusth",
+    "name": "Oscar Lusth",
+    "aliases": [
+      "Ozzy"
+    ],
+    "gender": "M",
+    "debutSeason": 13,
+    "seasons": [
+      13,
+      16,
+      23,
+      34,
+      50
+    ],
+    "bestFinish": 2,
+    "immunityWins": 8,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "parvati-shallow",
+    "name": "Parvati Shallow",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 13,
+    "seasons": [
+      13,
+      16,
+      20,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 4,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "rebecca-borman",
+    "name": "Rebecca Borman",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "rebekah-lee",
+    "name": "Rebekah Lee",
+    "aliases": [
+      "Becky"
+    ],
+    "gender": "F",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "sekou-bunch",
+    "name": "Sekou Bunch",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 20,
+    "immunityWins": 0,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "stephannie-favor",
+    "name": "Stephannie Favor",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "sundra-oakley",
+    "name": "Sundra Oakley",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "virgilio-garcia",
+    "name": "Virgilio Garcia",
+    "aliases": [
+      "Billy"
+    ],
+    "gender": "M",
+    "debutSeason": 13,
+    "seasons": [
+      13
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "yul-kwon",
+    "name": "Yul Kwon",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 13,
+    "seasons": [
+      13,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "alex-angarita",
+    "name": "Alex Angarita",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "andria-herd",
+    "name": "Andria Herd",
+    "aliases": [
+      "Dreamz"
+    ],
+    "gender": "M",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "anthony-robinson",
+    "name": "Anthony Robinson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "cassandra-franklin",
+    "name": "Cassandra Franklin",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 2,
+    "immunityWins": 0,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "earl-cole",
+    "name": "Earl Cole",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 1,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "edgardo-rivera",
+    "name": "Edgardo Rivera",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "erica-durousseau",
+    "name": "Erica Durousseau",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "gary-stritesky",
+    "name": "Gary Stritesky",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 55
+  },
+  {
+    "id": "james-reid",
+    "name": "James Reid",
+    "aliases": [
+      "Rocky"
+    ],
+    "gender": "M",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "jessica-deben",
+    "name": "Jessica deBen",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "kenward-bernis",
+    "name": "Kenward Bernis",
+    "aliases": [
+      "Boo"
+    ],
+    "gender": "M",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 5,
+    "immunityWins": 2,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "liliana-gomez",
+    "name": "Liliana Gomez",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "lisette-linares",
+    "name": "Lisette Linares",
+    "aliases": [
+      "Lisi"
+    ],
+    "gender": "F",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "michelle-yi",
+    "name": "Michelle Yi",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "mookie-lee",
+    "name": "Mookie Lee",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "rita-verreos",
+    "name": "Rita Verreos",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "stacy-kimball",
+    "name": "Stacy Kimball",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "sylvia-kwan",
+    "name": "Sylvia Kwan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 14,
+    "seasons": [
+      14
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 52
+  },
+  {
+    "id": "yau-man-chan",
+    "name": "Yau-Man Chan",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 14,
+    "seasons": [
+      14,
+      16
+    ],
+    "bestFinish": 4,
+    "immunityWins": 3,
+    "ageAtDebut": 54
+  },
+  {
+    "id": "aaron-reisberger",
+    "name": "Aaron Reisberger",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "amanda-kimmel",
+    "name": "Amanda Kimmel",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 15,
+    "seasons": [
+      15,
+      16,
+      20
+    ],
+    "bestFinish": 2,
+    "immunityWins": 4,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "ashley-massaro",
+    "name": "Ashley Massaro",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "courtney-yates",
+    "name": "Courtney Yates",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 15,
+    "seasons": [
+      15,
+      20
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "dave-cruser",
+    "name": "Dave Cruser",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "denise-martin",
+    "name": "Denise Martin",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "erik-huffman",
+    "name": "Erik Huffman",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "jaime-dugan",
+    "name": "Jaime Dugan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "james-clement",
+    "name": "James Clement",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 15,
+    "seasons": [
+      15,
+      16,
+      20
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "jean-robert-bellande",
+    "name": "Jean-Robert Bellande",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "leslie-nease",
+    "name": "Leslie Nease",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "michael-zernow",
+    "name": "Michael Zernow",
+    "aliases": [
+      "Frosti"
+    ],
+    "gender": "M",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 8,
+    "immunityWins": 1,
+    "ageAtDebut": 20
+  },
+  {
+    "id": "peih-gee-law",
+    "name": "Peih-Gee Law",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 15,
+    "seasons": [
+      15,
+      31
+    ],
+    "bestFinish": 5,
+    "immunityWins": 2,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "sherea-lloyd",
+    "name": "Sherea Lloyd",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "steve-morris",
+    "name": "Steve Morris",
+    "aliases": [
+      "Chicken"
+    ],
+    "gender": "M",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "todd-herzog",
+    "name": "Todd Herzog",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 15,
+    "seasons": [
+      15
+    ],
+    "bestFinish": 1,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "alexis-jones",
+    "name": "Alexis Jones",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 16,
+    "seasons": [
+      16
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "chet-welch",
+    "name": "Chet Welch",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 16,
+    "seasons": [
+      16
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 48
+  },
+  {
+    "id": "erik-reichenbach",
+    "name": "Erik Reichenbach",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 16,
+    "seasons": [
+      16,
+      26
+    ],
+    "bestFinish": 5,
+    "immunityWins": 4,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "jason-siska",
+    "name": "Jason Siska",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 16,
+    "seasons": [
+      16
+    ],
+    "bestFinish": 8,
+    "immunityWins": 1,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "joel-anderson",
+    "name": "Joel Anderson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 16,
+    "seasons": [
+      16
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "kathleen-sleckman",
+    "name": "Kathleen Sleckman",
+    "aliases": [
+      "Kathy"
+    ],
+    "gender": "F",
+    "debutSeason": 16,
+    "seasons": [
+      16
+    ],
+    "bestFinish": 13,
+    "immunityWins": 1,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "mary-sartain",
+    "name": "Mary Sartain",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 16,
+    "seasons": [
+      16
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "michael-bortone",
+    "name": "Michael Bortone",
+    "aliases": [
+      "Mikey B"
+    ],
+    "gender": "M",
+    "debutSeason": 16,
+    "seasons": [
+      16
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "natalie-bolton",
+    "name": "Natalie Bolton",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 16,
+    "seasons": [
+      16
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "tracy-hughes-wolf",
+    "name": "Tracy Hughes-Wolf",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 16,
+    "seasons": [
+      16
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 43
+  },
+  {
+    "id": "ace-gordon",
+    "name": "Ace Gordon",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "charlie-herschel",
+    "name": "Charlie Herschel",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "corinne-kaplan",
+    "name": "Corinne Kaplan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 17,
+    "seasons": [
+      17,
+      26
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "crystal-cox",
+    "name": "Crystal Cox",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "dan-kay",
+    "name": "Dan Kay",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "danny-brown",
+    "name": "Danny Brown",
+    "aliases": [
+      "GC"
+    ],
+    "gender": "M",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "gillian-larson",
+    "name": "Gillian Larson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 61
+  },
+  {
+    "id": "jacquie-berg",
+    "name": "Jacquie Berg",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "jessica-kiper",
+    "name": "Jessica Kiper",
+    "aliases": [
+      "Sugar"
+    ],
+    "gender": "F",
+    "debutSeason": 17,
+    "seasons": [
+      17,
+      20
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "kelly-czarnecki",
+    "name": "Kelly Czarnecki",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "ken-hoang",
+    "name": "Ken Hoang",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "marcus-lehman",
+    "name": "Marcus Lehman",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 10,
+    "immunityWins": 1,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "matty-whitmore",
+    "name": "Matty Whitmore",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "michelle-chase",
+    "name": "Michelle Chase",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "paloma-soto-castillo",
+    "name": "Paloma Soto-Castillo",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "randy-bailey",
+    "name": "Randy Bailey",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 17,
+    "seasons": [
+      17,
+      20
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 49
+  },
+  {
+    "id": "robert-crowley",
+    "name": "Robert Crowley",
+    "aliases": [
+      "Bob"
+    ],
+    "gender": "M",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 1,
+    "immunityWins": 3,
+    "ageAtDebut": 57
+  },
+  {
+    "id": "susie-smith",
+    "name": "Susie Smith",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 17,
+    "seasons": [
+      17
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "benjamin-wade",
+    "name": "Benjamin Wade",
+    "aliases": [
+      "Coach"
+    ],
+    "gender": "M",
+    "debutSeason": 18,
+    "seasons": [
+      18,
+      20,
+      23,
+      50
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "brendan-synnott",
+    "name": "Brendan Synnott",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "candace-smith",
+    "name": "Candace Smith",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "carolina-eastwood",
+    "name": "Carolina Eastwood",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "debra-beebe",
+    "name": "Debra Beebe",
+    "aliases": [
+      "Debbie"
+    ],
+    "gender": "F",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "erinn-lobdell",
+    "name": "Erinn Lobdell",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "james-thomas-jr",
+    "name": "James Thomas Jr.",
+    "aliases": [
+      "J.T."
+    ],
+    "gender": "M",
+    "debutSeason": 18,
+    "seasons": [
+      18,
+      20,
+      34
+    ],
+    "bestFinish": 1,
+    "immunityWins": 3,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "jerry-sims",
+    "name": "Jerry Sims",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 49
+  },
+  {
+    "id": "joe-dowdle",
+    "name": "Joe Dowdle",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "sandy-burgin",
+    "name": "Sandy Burgin",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 53
+  },
+  {
+    "id": "sierra-reed",
+    "name": "Sierra Reed",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "spencer-duhm",
+    "name": "Spencer Duhm",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 19
+  },
+  {
+    "id": "stephen-fishbach",
+    "name": "Stephen Fishbach",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 18,
+    "seasons": [
+      18,
+      31
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "sydney-wheeler",
+    "name": "Sydney Wheeler",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "tamara-johnson-george",
+    "name": "Tamara Johnson-George",
+    "aliases": [
+      "Taj"
+    ],
+    "gender": "F",
+    "debutSeason": 18,
+    "seasons": [
+      18
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "tyson-apostol",
+    "name": "Tyson Apostol",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 18,
+    "seasons": [
+      18,
+      20,
+      27,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 4,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "ashley-trainer",
+    "name": "Ashley Trainer",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "ben-browning",
+    "name": "Ben Browning",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "betsy-bolan",
+    "name": "Betsy Bolan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 48
+  },
+  {
+    "id": "brett-clouser",
+    "name": "Brett Clouser",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 4,
+    "immunityWins": 3,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "dave-ball",
+    "name": "Dave Ball",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "elizabeth-kim",
+    "name": "Elizabeth Kim",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "erik-cardona",
+    "name": "Erik Cardona",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "jaison-robinson",
+    "name": "Jaison Robinson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 5,
+    "immunityWins": 2,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "john-fincher",
+    "name": "John Fincher",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 9,
+    "immunityWins": 1,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "kelly-sharbaugh",
+    "name": "Kelly Sharbaugh",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "laura-morett",
+    "name": "Laura Morett",
+    "aliases": [
+      "Laura M."
+    ],
+    "gender": "F",
+    "debutSeason": 19,
+    "seasons": [
+      19,
+      27
+    ],
+    "bestFinish": 9,
+    "immunityWins": 2,
+    "ageAtDebut": 39
+  },
+  {
+    "id": "marisa-calihan",
+    "name": "Marisa Calihan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 20,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "mick-trimming",
+    "name": "Mick Trimming",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "mike-borassi",
+    "name": "Mike Borassi",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 62
+  },
+  {
+    "id": "monica-padilla",
+    "name": "Monica Padilla",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 19,
+    "seasons": [
+      19,
+      31
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "natalie-white",
+    "name": "Natalie White",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 1,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "russell-hantz",
+    "name": "Russell Hantz",
+    "aliases": [
+      "Russell H."
+    ],
+    "gender": "M",
+    "debutSeason": 19,
+    "seasons": [
+      19,
+      20,
+      22
+    ],
+    "bestFinish": 2,
+    "immunityWins": 3,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "russell-swan",
+    "name": "Russell Swan",
+    "aliases": [
+      "Russell S."
+    ],
+    "gender": "M",
+    "debutSeason": 19,
+    "seasons": [
+      19,
+      25
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "shannon-waters",
+    "name": "Shannon Waters",
+    "aliases": [
+      "Shambo"
+    ],
+    "gender": "F",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "yasmin-giles",
+    "name": "Yasmin Giles",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 19,
+    "seasons": [
+      19
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "alina-wilson",
+    "name": "Alina Wilson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "ben-henry",
+    "name": "Ben Henry",
+    "aliases": [
+      "Benry"
+    ],
+    "gender": "M",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "brenda-lowe",
+    "name": "Brenda Lowe",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 21,
+    "seasons": [
+      21,
+      26
+    ],
+    "bestFinish": 6,
+    "immunityWins": 2,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "chase-rice",
+    "name": "Chase Rice",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 2,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "dan-lembo",
+    "name": "Dan Lembo",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 63
+  },
+  {
+    "id": "holly-hoffman",
+    "name": "Holly Hoffman",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "james-tarantino",
+    "name": "James Tarantino",
+    "aliases": [
+      "Jimmy T."
+    ],
+    "gender": "M",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 48
+  },
+  {
+    "id": "jane-bright",
+    "name": "Jane Bright",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 6,
+    "immunityWins": 2,
+    "ageAtDebut": 56
+  },
+  {
+    "id": "jill-behm",
+    "name": "Jill Behm",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 43
+  },
+  {
+    "id": "jimmy-johnson",
+    "name": "Jimmy Johnson",
+    "aliases": [
+      "Jimmy J."
+    ],
+    "gender": "M",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 67
+  },
+  {
+    "id": "jud-birza",
+    "name": "Jud Birza",
+    "aliases": [
+      "Fabio"
+    ],
+    "gender": "M",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 1,
+    "immunityWins": 4,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "kelly-bruno",
+    "name": "Kelly Bruno",
+    "aliases": [
+      "Kelly B."
+    ],
+    "gender": "F",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "kelly-shinn",
+    "name": "Kelly Shinn",
+    "aliases": [
+      "Purple Kelly"
+    ],
+    "gender": "F",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 20
+  },
+  {
+    "id": "marty-piombo",
+    "name": "Marty Piombo",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 48
+  },
+  {
+    "id": "matthew-lenahan",
+    "name": "Matthew Lenahan",
+    "aliases": [
+      "Sash"
+    ],
+    "gender": "M",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "naonka-mixon",
+    "name": "NaOnka Mixon",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "shannon-elkins",
+    "name": "Shannon Elkins",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "tyrone-davis",
+    "name": "Tyrone Davis",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "wendy-jo-desmidt-kohlhoff",
+    "name": "Wendy-Jo DeSmidt-Kohlhoff",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 20,
+    "immunityWins": 0,
+    "ageAtDebut": 48
+  },
+  {
+    "id": "yve-rojas",
+    "name": "Yve Rojas",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 21,
+    "seasons": [
+      21
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "andrea-boehlke",
+    "name": "Andrea Boehlke",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 22,
+    "seasons": [
+      22,
+      26,
+      34
+    ],
+    "bestFinish": 5,
+    "immunityWins": 4,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "ashley-underwood",
+    "name": "Ashley Underwood",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 4,
+    "immunityWins": 2,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "david-murphy",
+    "name": "David Murphy",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "francesca-hogi",
+    "name": "Francesca Hogi",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 22,
+    "seasons": [
+      22,
+      26
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "grant-mattos",
+    "name": "Grant Mattos",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 6,
+    "immunityWins": 2,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "julie-wolfe",
+    "name": "Julie Wolfe",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 50
+  },
+  {
+    "id": "krista-klumpp",
+    "name": "Krista Klumpp",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "kristina-kell",
+    "name": "Kristina Kell",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "matt-elrod",
+    "name": "Matt Elrod",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "mike-chiesl",
+    "name": "Mike Chiesl",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "natalie-tenerelli",
+    "name": "Natalie Tenerelli",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 19
+  },
+  {
+    "id": "phillip-sheppard",
+    "name": "Phillip Sheppard",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 22,
+    "seasons": [
+      22,
+      26
+    ],
+    "bestFinish": 2,
+    "immunityWins": 0,
+    "ageAtDebut": 52
+  },
+  {
+    "id": "ralph-kiser",
+    "name": "Ralph Kiser",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "sarita-white",
+    "name": "Sarita White",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "stephanie-valencia",
+    "name": "Stephanie Valencia",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "steve-wright",
+    "name": "Steve Wright",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 22,
+    "seasons": [
+      22
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 51
+  },
+  {
+    "id": "albert-destrade",
+    "name": "Albert Destrade",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "brandon-hantz",
+    "name": "Brandon Hantz",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 23,
+    "seasons": [
+      23,
+      26
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 19
+  },
+  {
+    "id": "christine-shields-markoski",
+    "name": "Christine Shields Markoski",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 39
+  },
+  {
+    "id": "dawn-meehan",
+    "name": "Dawn Meehan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 23,
+    "seasons": [
+      23,
+      26
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "edna-ma",
+    "name": "Edna Ma",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "elyse-umemoto",
+    "name": "Elyse Umemoto",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "jim-rice",
+    "name": "Jim Rice",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 11,
+    "immunityWins": 1,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "john-cochran",
+    "name": "John Cochran",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 23,
+    "seasons": [
+      23,
+      26
+    ],
+    "bestFinish": 1,
+    "immunityWins": 3,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "keith-tollefson",
+    "name": "Keith Tollefson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "mark-caruso",
+    "name": "Mark Caruso",
+    "aliases": [
+      "Papa Bear"
+    ],
+    "gender": "M",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 48
+  },
+  {
+    "id": "mikayla-wingle",
+    "name": "Mikayla Wingle",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "rick-nelson",
+    "name": "Rick Nelson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 51
+  },
+  {
+    "id": "semhar-tadesse",
+    "name": "Semhar Tadesse",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "sophie-clarke",
+    "name": "Sophie Clarke",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 23,
+    "seasons": [
+      23,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 3,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "stacey-powell",
+    "name": "Stacey Powell",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "whitney-duncan",
+    "name": "Whitney Duncan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 23,
+    "seasons": [
+      23
+    ],
+    "bestFinish": 9,
+    "immunityWins": 1,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "alicia-rosa",
+    "name": "Alicia Rosa",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "bill-posley",
+    "name": "Bill Posley",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "chelsea-meissner",
+    "name": "Chelsea Meissner",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "christina-cha",
+    "name": "Christina Cha",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "colton-cumbie",
+    "name": "Colton Cumbie",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 24,
+    "seasons": [
+      24,
+      27
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "greg-smith",
+    "name": "Greg Smith",
+    "aliases": [
+      "Tarzan"
+    ],
+    "gender": "M",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 64
+  },
+  {
+    "id": "jay-byars",
+    "name": "Jay Byars",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 10,
+    "immunityWins": 1,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "jonas-otsuji",
+    "name": "Jonas Otsuji",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "kat-edorsson",
+    "name": "Kat Edorsson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 24,
+    "seasons": [
+      24,
+      27
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "kim-spradlin-wolfe",
+    "name": "Kim Spradlin-Wolfe",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 24,
+    "seasons": [
+      24,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 5,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "kourtney-moon",
+    "name": "Kourtney Moon",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "leif-manson",
+    "name": "Leif Manson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "matt-quinlan",
+    "name": "Matt Quinlan",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "michael-jefferson",
+    "name": "Michael Jefferson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "monica-culpepper",
+    "name": "Monica Culpepper",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 24,
+    "seasons": [
+      24,
+      27
+    ],
+    "bestFinish": 2,
+    "immunityWins": 3,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "nina-acosta",
+    "name": "Nina Acosta",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 51
+  },
+  {
+    "id": "sabrina-thompson",
+    "name": "Sabrina Thompson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 24,
+    "seasons": [
+      24
+    ],
+    "bestFinish": 2,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "troy-robertson",
+    "name": "Troy Robertson",
+    "aliases": [
+      "Troyzan"
+    ],
+    "gender": "M",
+    "debutSeason": 24,
+    "seasons": [
+      24,
+      34
+    ],
+    "bestFinish": 3,
+    "immunityWins": 3,
+    "ageAtDebut": 50
+  },
+  {
+    "id": "abi-maria-gomes",
+    "name": "Abi-Maria Gomes",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 25,
+    "seasons": [
+      25,
+      31
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "angie-layton",
+    "name": "Angie Layton",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 20
+  },
+  {
+    "id": "artis-silvester",
+    "name": "Artis Silvester",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 53
+  },
+  {
+    "id": "carter-williams",
+    "name": "Carter Williams",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 6,
+    "immunityWins": 2,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "dana-lambert",
+    "name": "Dana Lambert",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "denise-stapley",
+    "name": "Denise Stapley",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 25,
+    "seasons": [
+      25,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 3,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "jeff-kent",
+    "name": "Jeff Kent",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "katie-hanson",
+    "name": "Katie Hanson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "lisa-whelchel",
+    "name": "Lisa Whelchel",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 49
+  },
+  {
+    "id": "malcolm-freberg",
+    "name": "Malcolm Freberg",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 25,
+    "seasons": [
+      25,
+      26,
+      34
+    ],
+    "bestFinish": 4,
+    "immunityWins": 2,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "peter-yurkowski",
+    "name": "Peter Yurkowski",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "roberta-saint-amour",
+    "name": "Roberta Saint-Amour",
+    "aliases": [
+      "RC"
+    ],
+    "gender": "F",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "roxanne-morris",
+    "name": "Roxanne Morris",
+    "aliases": [
+      "Roxy"
+    ],
+    "gender": "F",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "sarah-dawson",
+    "name": "Sarah Dawson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "zane-knight",
+    "name": "Zane Knight",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 25,
+    "seasons": [
+      25
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "alexandra-pohevitz",
+    "name": "Alexandra Pohevitz",
+    "aliases": [
+      "Allie"
+    ],
+    "gender": "F",
+    "debutSeason": 26,
+    "seasons": [
+      26
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "edward-fox",
+    "name": "Edward Fox",
+    "aliases": [
+      "Eddie"
+    ],
+    "gender": "M",
+    "debutSeason": 26,
+    "seasons": [
+      26
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "hope-driskill",
+    "name": "Hope Driskill",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 26,
+    "seasons": [
+      26
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "julia-landauer",
+    "name": "Julia Landauer",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 26,
+    "seasons": [
+      26
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "laura-alexander",
+    "name": "Laura Alexander",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 26,
+    "seasons": [
+      26
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "matt-bischoff",
+    "name": "Matt Bischoff",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 26,
+    "seasons": [
+      26
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "michael-snow",
+    "name": "Michael Snow",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 26,
+    "seasons": [
+      26
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "reynold-toepfer",
+    "name": "Reynold Toepfer",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 26,
+    "seasons": [
+      26
+    ],
+    "bestFinish": 8,
+    "immunityWins": 1,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "shamar-thomas",
+    "name": "Shamar Thomas",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 26,
+    "seasons": [
+      26
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "sherri-biethman",
+    "name": "Sherri Biethman",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 26,
+    "seasons": [
+      26
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "brad-culpepper",
+    "name": "Brad Culpepper",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 27,
+    "seasons": [
+      27,
+      34
+    ],
+    "bestFinish": 2,
+    "immunityWins": 5,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "caleb-bankston",
+    "name": "Caleb Bankston",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 27,
+    "seasons": [
+      27
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "ciera-eastin",
+    "name": "Ciera Eastin",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 27,
+    "seasons": [
+      27,
+      31,
+      34
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "hayden-moss",
+    "name": "Hayden Moss",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 27,
+    "seasons": [
+      27
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "john-cody",
+    "name": "John Cody",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 27,
+    "seasons": [
+      27
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "katie-collins",
+    "name": "Katie Collins",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 27,
+    "seasons": [
+      27
+    ],
+    "bestFinish": 7,
+    "immunityWins": 1,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "laura-boneham",
+    "name": "Laura Boneham",
+    "aliases": [
+      "Laura B."
+    ],
+    "gender": "F",
+    "debutSeason": 27,
+    "seasons": [
+      27
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "marissa-peterson",
+    "name": "Marissa Peterson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 27,
+    "seasons": [
+      27
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "rachel-foulger",
+    "name": "Rachel Foulger",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 27,
+    "seasons": [
+      27
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "vytas-baskauskas",
+    "name": "Vytas Baskauskas",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 27,
+    "seasons": [
+      27,
+      31
+    ],
+    "bestFinish": 10,
+    "immunityWins": 1,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "alexis-maxwell",
+    "name": "Alexis Maxwell",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "brice-johnston",
+    "name": "Brice Johnston",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "cliff-robinson",
+    "name": "Cliff Robinson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "david-samson",
+    "name": "David Samson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "garrett-adelstein",
+    "name": "Garrett Adelstein",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "jtia-taylor",
+    "name": "J'Tia Taylor",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "jefra-bland",
+    "name": "Jefra Bland",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "jeremiah-wood",
+    "name": "Jeremiah Wood",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "kassandra-mcquillen",
+    "name": "Kassandra McQuillen",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 28,
+    "seasons": [
+      28,
+      31
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "latasha-fox",
+    "name": "Latasha Fox",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 28,
+    "seasons": [
+      28,
+      31
+    ],
+    "bestFinish": 2,
+    "immunityWins": 3,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "lindsey-ogle",
+    "name": "Lindsey Ogle",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "lj-mckanas",
+    "name": "LJ McKanas",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "morgan-mcleod",
+    "name": "Morgan McLeod",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "sarah-lacina",
+    "name": "Sarah Lacina",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 28,
+    "seasons": [
+      28,
+      34,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "spencer-bledsoe",
+    "name": "Spencer Bledsoe",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 28,
+    "seasons": [
+      28,
+      31
+    ],
+    "bestFinish": 3,
+    "immunityWins": 6,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "tony-vlachos",
+    "name": "Tony Vlachos",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 28,
+    "seasons": [
+      28,
+      34,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 4,
+    "ageAtDebut": 39
+  },
+  {
+    "id": "trish-hegarty",
+    "name": "Trish Hegarty",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 28,
+    "seasons": [
+      28
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 48
+  },
+  {
+    "id": "yung-hwang",
+    "name": "Yung Hwang",
+    "aliases": [
+      "Woo"
+    ],
+    "gender": "M",
+    "debutSeason": 28,
+    "seasons": [
+      28,
+      31
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "alec-christy",
+    "name": "Alec Christy",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "baylor-wilson",
+    "name": "Baylor Wilson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 20
+  },
+  {
+    "id": "dale-wentworth",
+    "name": "Dale Wentworth",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 55
+  },
+  {
+    "id": "drew-christy",
+    "name": "Drew Christy",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "jaclyn-schultz",
+    "name": "Jaclyn Schultz",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "jeremy-collins",
+    "name": "Jeremy Collins",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 29,
+    "seasons": [
+      29,
+      31,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 3,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "john-rocker",
+    "name": "John Rocker",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 39
+  },
+  {
+    "id": "jon-misch",
+    "name": "Jon Misch",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "josh-canfield",
+    "name": "Josh Canfield",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "julie-mcgee",
+    "name": "Julie McGee",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "keith-nale",
+    "name": "Keith Nale",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 29,
+    "seasons": [
+      29,
+      31
+    ],
+    "bestFinish": 4,
+    "immunityWins": 4,
+    "ageAtDebut": 53
+  },
+  {
+    "id": "kelley-wentworth",
+    "name": "Kelley Wentworth",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 29,
+    "seasons": [
+      29,
+      31,
+      38
+    ],
+    "bestFinish": 4,
+    "immunityWins": 2,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "missy-payne",
+    "name": "Missy Payne",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "nadiya-anderson",
+    "name": "Nadiya Anderson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "natalie-anderson",
+    "name": "Natalie Anderson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 29,
+    "seasons": [
+      29,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 2,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "reed-kelly",
+    "name": "Reed Kelly",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 8,
+    "immunityWins": 1,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "val-collins",
+    "name": "Val Collins",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "wes-nale",
+    "name": "Wes Nale",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 29,
+    "seasons": [
+      29
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "carolyn-rivera",
+    "name": "Carolyn Rivera",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 52
+  },
+  {
+    "id": "dan-foley",
+    "name": "Dan Foley",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "hali-ford",
+    "name": "Hali Ford",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 30,
+    "seasons": [
+      30,
+      34
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "jenn-brown",
+    "name": "Jenn Brown",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "joaquin-souberbielle",
+    "name": "Joaquin Souberbielle",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "joe-anglim",
+    "name": "Joe Anglim",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 30,
+    "seasons": [
+      30,
+      31,
+      38
+    ],
+    "bestFinish": 8,
+    "immunityWins": 6,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "kelly-remington",
+    "name": "Kelly Remington",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 44
+  },
+  {
+    "id": "lindsey-cascaddan",
+    "name": "Lindsey Cascaddan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "max-dawson",
+    "name": "Max Dawson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "mike-holloway",
+    "name": "Mike Holloway",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 1,
+    "immunityWins": 5,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "nina-poersch",
+    "name": "Nina Poersch",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 51
+  },
+  {
+    "id": "rodney-lavoie-jr",
+    "name": "Rodney Lavoie Jr.",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "shirin-oskooi",
+    "name": "Shirin Oskooi",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 30,
+    "seasons": [
+      30,
+      31
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "sierra-dawn-thomas",
+    "name": "Sierra Dawn Thomas",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 30,
+    "seasons": [
+      30,
+      34
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "so-kim",
+    "name": "So Kim",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "tyler-fredrickson",
+    "name": "Tyler Fredrickson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 7,
+    "immunityWins": 1,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "vince-sly",
+    "name": "Vince Sly",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "will-sims-ii",
+    "name": "Will Sims II",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 30,
+    "seasons": [
+      30
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "alecia-holden",
+    "name": "Alecia Holden",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "anna-khait",
+    "name": "Anna Khait",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "aubry-bracco",
+    "name": "Aubry Bracco",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 32,
+    "seasons": [
+      32,
+      34,
+      38,
+      50
+    ],
+    "bestFinish": 1,
+    "immunityWins": 2,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "caleb-reynolds",
+    "name": "Caleb Reynolds",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 32,
+    "seasons": [
+      32,
+      34
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "cydney-gillon",
+    "name": "Cydney Gillon",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 4,
+    "immunityWins": 1,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "darnell-hamilton",
+    "name": "Darnell Hamilton",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "debbie-wanner",
+    "name": "Debbie Wanner",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 32,
+    "seasons": [
+      32,
+      34
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 49
+  },
+  {
+    "id": "elisabeth-markham",
+    "name": "Elisabeth Markham",
+    "aliases": [
+      "Liz"
+    ],
+    "gender": "F",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "jennifer-lanzetti",
+    "name": "Jennifer Lanzetti",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "joseph-del-campo",
+    "name": "Joseph Del Campo",
+    "aliases": [
+      "Joe"
+    ],
+    "gender": "M",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 71
+  },
+  {
+    "id": "julia-sokolowski",
+    "name": "Julia Sokolowski",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 7,
+    "immunityWins": 1,
+    "ageAtDebut": 19
+  },
+  {
+    "id": "kyle-jason",
+    "name": "Kyle Jason",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "michele-fitzgerald",
+    "name": "Michele Fitzgerald",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 32,
+    "seasons": [
+      32,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 4,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "neal-gottlieb",
+    "name": "Neal Gottlieb",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "nick-maiorano",
+    "name": "Nick Maiorano",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 10,
+    "immunityWins": 1,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "peter-baggenstos",
+    "name": "Peter Baggenstos",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "scot-pollard",
+    "name": "Scot Pollard",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 32,
+    "seasons": [
+      32
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "tai-trang",
+    "name": "Tai Trang",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 32,
+    "seasons": [
+      32,
+      34
+    ],
+    "bestFinish": 3,
+    "immunityWins": 2,
+    "ageAtDebut": 51
+  },
+  {
+    "id": "adam-klein",
+    "name": "Adam Klein",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 33,
+    "seasons": [
+      33,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 1,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "bret-labelle",
+    "name": "Bret LaBelle",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "chris-hammons",
+    "name": "Chris Hammons",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "ciandre-taylor",
+    "name": "Ciandre Taylor",
+    "aliases": [
+      "CeCe"
+    ],
+    "gender": "F",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 39
+  },
+  {
+    "id": "david-wright",
+    "name": "David Wright",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 33,
+    "seasons": [
+      33,
+      38
+    ],
+    "bestFinish": 4,
+    "immunityWins": 2,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "hannah-shapiro",
+    "name": "Hannah Shapiro",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "jessica-figueroa",
+    "name": "Jessica Figueroa",
+    "aliases": [
+      "Figgy"
+    ],
+    "gender": "F",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "jessica-lewis",
+    "name": "Jessica Lewis",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "justin-starrett",
+    "name": "Justin Starrett",
+    "aliases": [
+      "Jay"
+    ],
+    "gender": "M",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 6,
+    "immunityWins": 2,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "ken-mcnickle",
+    "name": "Ken McNickle",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 2,
+    "immunityWins": 4,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "lucy-huang",
+    "name": "Lucy Huang",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "mari-takahashi",
+    "name": "Mari Takahashi",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "michaela-bradshaw",
+    "name": "Michaela Bradshaw",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 33,
+    "seasons": [
+      33,
+      34
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "michelle-schubert",
+    "name": "Michelle Schubert",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "paul-wachter",
+    "name": "Paul Wachter",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 52
+  },
+  {
+    "id": "rachel-ako",
+    "name": "Rachel Ako",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 20,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "sunday-burquest",
+    "name": "Sunday Burquest",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "taylor-lee-stocker",
+    "name": "Taylor Lee Stocker",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "will-wahl",
+    "name": "Will Wahl",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 33,
+    "seasons": [
+      33
+    ],
+    "bestFinish": 8,
+    "immunityWins": 1,
+    "ageAtDebut": 18
+  },
+  {
+    "id": "zeke-smith",
+    "name": "Zeke Smith",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 33,
+    "seasons": [
+      33,
+      34
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "alan-ball",
+    "name": "Alan Ball",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "alexandrea-elliott",
+    "name": "Alexandrea Elliott",
+    "aliases": [
+      "Ali"
+    ],
+    "gender": "F",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "ashley-nolan",
+    "name": "Ashley Nolan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 6,
+    "immunityWins": 2,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "ben-driebergen",
+    "name": "Ben Driebergen",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 35,
+    "seasons": [
+      35,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "chrissy-hofbeck",
+    "name": "Chrissy Hofbeck",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 35,
+    "seasons": [
+      35,
+      50
+    ],
+    "bestFinish": 2,
+    "immunityWins": 4,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "cole-medders",
+    "name": "Cole Medders",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 10,
+    "immunityWins": 1,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "desiree-williams",
+    "name": "Desiree Williams",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 11,
+    "immunityWins": 1,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "devon-pinto",
+    "name": "Devon Pinto",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "jessica-johnston",
+    "name": "Jessica Johnston",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "joe-mena",
+    "name": "Joe Mena",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "john-hilsabeck",
+    "name": "John Hilsabeck",
+    "aliases": [
+      "JP"
+    ],
+    "gender": "M",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "katrina-radke",
+    "name": "Katrina Radke",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "lauren-rimmer",
+    "name": "Lauren Rimmer",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 7,
+    "immunityWins": 1,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "mike-zahalsky",
+    "name": "Mike Zahalsky",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 43
+  },
+  {
+    "id": "patrick-bolton",
+    "name": "Patrick Bolton",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "roark-luskin",
+    "name": "Roark Luskin",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "ryan-ulrich",
+    "name": "Ryan Ulrich",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "simone-nguyen",
+    "name": "Simone Nguyen",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 35,
+    "seasons": [
+      35
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "angela-perkins",
+    "name": "Angela Perkins",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 4,
+    "immunityWins": 1,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "bradley-kleihege",
+    "name": "Bradley Kleihege",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "brendan-shapiro",
+    "name": "Brendan Shapiro",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "chelsea-townsend",
+    "name": "Chelsea Townsend",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 8,
+    "immunityWins": 2,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "chris-noble",
+    "name": "Chris Noble",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "desiree-afuye",
+    "name": "Desiree Afuye",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "domenick-abbate",
+    "name": "Domenick Abbate",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 2,
+    "immunityWins": 3,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "donathan-hurley",
+    "name": "Donathan Hurley",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "jacob-derwin",
+    "name": "Jacob Derwin",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "james-lim",
+    "name": "James Lim",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "jenna-bowman",
+    "name": "Jenna Bowman",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "kellyn-bechtold",
+    "name": "Kellyn Bechtold",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 7,
+    "immunityWins": 1,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "laurel-johnson",
+    "name": "Laurel Johnson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "libby-vincek",
+    "name": "Libby Vincek",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "michael-yerger",
+    "name": "Michael Yerger",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 18
+  },
+  {
+    "id": "morgan-ricke",
+    "name": "Morgan Ricke",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "sebastian-noel",
+    "name": "Sebastian Noel",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 22
+  },
+  {
+    "id": "stephanie-gonzalez",
+    "name": "Stephanie Gonzalez",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 20,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "stephanie-johnson",
+    "name": "Stephanie Johnson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 36,
+    "seasons": [
+      36
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "wendell-holland",
+    "name": "Wendell Holland",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 36,
+    "seasons": [
+      36,
+      40
+    ],
+    "bestFinish": 1,
+    "immunityWins": 2,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "alec-merlino",
+    "name": "Alec Merlino",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 10,
+    "immunityWins": 1,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "alison-raybould",
+    "name": "Alison Raybould",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "angelina-keeley",
+    "name": "Angelina Keeley",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 37,
+    "seasons": [
+      37,
+      50
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "bi-nguyen",
+    "name": "Bi Nguyen",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "carl-boudreaux",
+    "name": "Carl Boudreaux",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "christian-hubicki",
+    "name": "Christian Hubicki",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 37,
+    "seasons": [
+      37,
+      50
+    ],
+    "bestFinish": 7,
+    "immunityWins": 1,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "dan-rengering",
+    "name": "Dan Rengering",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 11,
+    "immunityWins": 1,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "davie-rickenbacker",
+    "name": "Davie Rickenbacker",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "elizabeth-olson",
+    "name": "Elizabeth Olson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "gabby-pascuzzi",
+    "name": "Gabby Pascuzzi",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "jeremy-crawford",
+    "name": "Jeremy Crawford",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "jessica-peet",
+    "name": "Jessica Peet",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 19
+  },
+  {
+    "id": "john-hennigan",
+    "name": "John Hennigan",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "kara-kay",
+    "name": "Kara Kay",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 4,
+    "immunityWins": 1,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "lyrsa-torres",
+    "name": "Lyrsa Torres",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "mike-white",
+    "name": "Mike White",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 37,
+    "seasons": [
+      37,
+      50
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "natalia-azoqa",
+    "name": "Natalia Azoqa",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "natalie-cole",
+    "name": "Natalie Cole",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 57
+  },
+  {
+    "id": "nick-wilson",
+    "name": "Nick Wilson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 37,
+    "seasons": [
+      37,
+      40
+    ],
     "bestFinish": 1,
     "immunityWins": 4,
     "ageAtDebut": 27
   },
   {
-    "id": "fake-bravo",
-    "name": "Placeholder Bravo",
+    "id": "pat-cusack",
+    "name": "Pat Cusack",
     "aliases": [],
     "gender": "M",
-    "debutSeason": 5,
-    "seasons": [5],
-    "bestFinish": 6,
-    "immunityWins": 1,
-    "ageAtDebut": 34
-  },
-  {
-    "id": "fake-charlie",
-    "name": "Placeholder Charlie",
-    "aliases": ["Chuck Fakename"],
-    "gender": "NB",
-    "debutSeason": 9,
-    "seasons": [9],
-    "bestFinish": 3,
-    "immunityWins": 2,
-    "ageAtDebut": 29
-  },
-  {
-    "id": "fake-delta",
-    "name": "Placeholder Delta",
-    "aliases": [],
-    "gender": "F",
-    "debutSeason": 12,
-    "seasons": [12, 15, 20],
-    "bestFinish": 2,
-    "immunityWins": 5,
+    "debutSeason": 37,
+    "seasons": [
+      37
+    ],
+    "bestFinish": 20,
+    "immunityWins": 0,
     "ageAtDebut": 41
   },
   {
-    "id": "fake-echo",
-    "name": "Zoë Placeholder-Echo",
-    "aliases": ["Echo"],
+    "id": "aurora-mccreary",
+    "name": "Aurora McCreary",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 7,
+    "immunityWins": 2,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "chris-underwood",
+    "name": "Chris Underwood",
+    "aliases": [],
     "gender": "M",
-    "debutSeason": 15,
-    "seasons": [15],
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 1,
+    "immunityWins": 1,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "dan-dasilva",
+    "name": "Dan DaSilva",
+    "aliases": [
+      "Wardog"
+    ],
+    "gender": "M",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
     "bestFinish": 9,
     "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "eric-hafemann",
+    "name": "Eric Hafemann",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "gavin-whitson",
+    "name": "Gavin Whitson",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "julia-carter",
+    "name": "Julia Carter",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "julie-rosenberg",
+    "name": "Julie Rosenberg",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 3,
+    "immunityWins": 2,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "keith-sowell",
+    "name": "Keith Sowell",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 19
+  },
+  {
+    "id": "lauren-oconnell",
+    "name": "Lauren O'Connell",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "reem-daly",
+    "name": "Reem Daly",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "rick-devens",
+    "name": "Rick Devens",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 38,
+    "seasons": [
+      38,
+      50
+    ],
+    "bestFinish": 4,
+    "immunityWins": 4,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "ron-clark",
+    "name": "Ron Clark",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "victoria-baamonde",
+    "name": "Victoria Baamonde",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "wendy-diaz",
+    "name": "Wendy Diaz",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 38,
+    "seasons": [
+      38
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "aaron-meredith",
+    "name": "Aaron Meredith",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 11,
+    "immunityWins": 2,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "chelsea-walker",
+    "name": "Chelsea Walker",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "dan-spilo",
+    "name": "Dan Spilo",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 48
+  },
+  {
+    "id": "dean-kowalski",
+    "name": "Dean Kowalski",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "elaine-stott",
+    "name": "Elaine Stott",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "elizabeth-beisel",
+    "name": "Elizabeth Beisel",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "jack-nichting",
+    "name": "Jack Nichting",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "jamal-shipman",
+    "name": "Jamal Shipman",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "janet-carbin",
+    "name": "Janet Carbin",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 59
+  },
+  {
+    "id": "jason-linden",
+    "name": "Jason Linden",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "karishma-patel",
+    "name": "Karishma Patel",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "kellee-kim",
+    "name": "Kellee Kim",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "lauren-beck",
+    "name": "Lauren Beck",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 4,
+    "immunityWins": 1,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "missy-byrd",
+    "name": "Missy Byrd",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 10,
+    "immunityWins": 1,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "molly-byman",
+    "name": "Molly Byman",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 19,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "noura-salman",
+    "name": "Noura Salman",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 3,
+    "immunityWins": 2,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "ronnie-bardah",
+    "name": "Ronnie Bardah",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 20,
+    "immunityWins": 0,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "tom-laidlaw",
+    "name": "Tom Laidlaw",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 60
+  },
+  {
+    "id": "tommy-sheehan",
+    "name": "Tommy Sheehan",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 1,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "vince-moua",
+    "name": "Vince Moua",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 39,
+    "seasons": [
+      39
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "brad-reese",
+    "name": "Brad Reese",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 50
+  },
+  {
+    "id": "danny-mccray",
+    "name": "Danny McCray",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "david-voce",
+    "name": "David Voce",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "deshawn-radden",
+    "name": "Deshawn Radden",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 2,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "eric-abraham",
+    "name": "Eric Abraham",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 51
+  },
+  {
+    "id": "erika-casupanan",
+    "name": "Erika Casupanan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 1,
+    "immunityWins": 1,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "evvie-jagoda",
+    "name": "Evvie Jagoda",
+    "aliases": [],
+    "gender": "NB",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 9,
+    "immunityWins": 1,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "genie-chen",
+    "name": "Genie Chen",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 46
+  },
+  {
+    "id": "heather-aldret",
+    "name": "Heather Aldret",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 52
+  },
+  {
+    "id": "jairus-robinson",
+    "name": "Jairus Robinson",
+    "aliases": [
+      "JD"
+    ],
+    "gender": "M",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 20
+  },
+  {
+    "id": "liana-wallace",
+    "name": "Liana Wallace",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 20
+  },
+  {
+    "id": "naseer-muttalif",
+    "name": "Naseer Muttalif",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "ricard-foye",
+    "name": "Ricard Foye",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 5,
+    "immunityWins": 3,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "sara-wilson",
+    "name": "Sara Wilson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "shantel-smith",
+    "name": "Shantel Smith",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "sydney-segal",
+    "name": "Sydney Segal",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "tiffany-seely",
+    "name": "Tiffany Seely",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "xander-hastings",
+    "name": "Xander Hastings",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 41,
+    "seasons": [
+      41
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 20
+  },
+  {
+    "id": "chanelle-howell",
+    "name": "Chanelle Howell",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "daniel-strunk",
+    "name": "Daniel Strunk",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "drea-wheeler",
+    "name": "Drea Wheeler",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "hai-giang",
+    "name": "Hai Giang",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "jackson-fox",
+    "name": "Jackson Fox",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "jenny-kim",
+    "name": "Jenny Kim",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 43
+  },
+  {
+    "id": "jonathan-young",
+    "name": "Jonathan Young",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 42,
+    "seasons": [
+      42,
+      50
+    ],
+    "bestFinish": 2,
+    "immunityWins": 3,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "lindsay-dolashewich",
+    "name": "Lindsay Dolashewich",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 5,
+    "immunityWins": 2,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "lydia-meredith",
+    "name": "Lydia Meredith",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
     "ageAtDebut": 22
+  },
+  {
+    "id": "marya-sherron",
+    "name": "Marya Sherron",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "maryanne-oketch",
+    "name": "Maryanne Oketch",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 1,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "mike-turner",
+    "name": "Mike Turner",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 57
+  },
+  {
+    "id": "omar-zaheer",
+    "name": "Omar Zaheer",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "rocksroy-bailey",
+    "name": "Rocksroy Bailey",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 43
+  },
+  {
+    "id": "romeo-escobar",
+    "name": "Romeo Escobar",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "swati-goel",
+    "name": "Swati Goel",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 19
+  },
+  {
+    "id": "tori-meehan",
+    "name": "Tori Meehan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 9,
+    "immunityWins": 2,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "zach-wurthenberger",
+    "name": "Zach Wurthenberger",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 42,
+    "seasons": [
+      42
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "cassidy-clark",
+    "name": "Cassidy Clark",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 2,
+    "immunityWins": 3,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "cody-assenmacher",
+    "name": "Cody Assenmacher",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "dwight-moore",
+    "name": "Dwight Moore",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "elie-scott",
+    "name": "Elie Scott",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "geo-bustamante",
+    "name": "Geo Bustamante",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "james-jones",
+    "name": "James Jones",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 36
+  },
+  {
+    "id": "jeanine-zheng",
+    "name": "Jeanine Zheng",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "jesse-lopez",
+    "name": "Jesse Lopez",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "justine-brennan",
+    "name": "Justine Brennan",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "karla-cruz-godoy",
+    "name": "Karla Cruz Godoy",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "lindsay-carmine",
+    "name": "Lindsay Carmine",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "mike-gabler",
+    "name": "Mike Gabler",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 1,
+    "immunityWins": 1,
+    "ageAtDebut": 51
+  },
+  {
+    "id": "morriah-young",
+    "name": "Morriah Young",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "nneka-ejere",
+    "name": "Nneka Ejere",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 43
+  },
+  {
+    "id": "noelle-lambert",
+    "name": "Noelle Lambert",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "owen-knight",
+    "name": "Owen Knight",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 3,
+    "immunityWins": 3,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "ryan-medrano",
+    "name": "Ryan Medrano",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "sami-layadi",
+    "name": "Sami Layadi",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 43,
+    "seasons": [
+      43
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 19
+  },
+  {
+    "id": "brandon-cottom",
+    "name": "Brandon Cottom",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "bruce-perreault",
+    "name": "Bruce Perreault",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 44,
+    "seasons": [
+      44,
+      45
+    ],
+    "bestFinish": 8,
+    "immunityWins": 1,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "carolyn-wiger",
+    "name": "Carolyn Wiger",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "carson-garrett",
+    "name": "Carson Garrett",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 4,
+    "immunityWins": 2,
+    "ageAtDebut": 20
+  },
+  {
+    "id": "claire-rafson",
+    "name": "Claire Rafson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "danny-massa",
+    "name": "Danny Massa",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "frannie-marin",
+    "name": "Frannie Marin",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 8,
+    "immunityWins": 1,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "heidi-lagares-greenblatt",
+    "name": "Heidi Lagares-Greenblatt",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 42
+  },
+  {
+    "id": "helen-li",
+    "name": "Helen Li",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "jaime-lynn-ruiz",
+    "name": "Jaime Lynn Ruiz",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "josh-wilder",
+    "name": "Josh Wilder",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "kane-fritzler",
+    "name": "Kane Fritzler",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "lauren-harpe",
+    "name": "Lauren Harpe",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 5,
+    "immunityWins": 2,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "maddy-pomilla",
+    "name": "Maddy Pomilla",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "matt-blankinship",
+    "name": "Matt Blankinship",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "matthew-grinstead-mayle",
+    "name": "Matthew Grinstead-Mayle",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 43
+  },
+  {
+    "id": "sarah-wade",
+    "name": "Sarah Wade",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "yam-yam-arocho",
+    "name": "Yam Yam Arocho",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 44,
+    "seasons": [
+      44
+    ],
+    "bestFinish": 1,
+    "immunityWins": 1,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "austin-li-coon",
+    "name": "Austin Li Coon",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "brando-meyer",
+    "name": "Brando Meyer",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "brandon-donlon",
+    "name": "Brandon Donlon",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "dee-valladares",
+    "name": "Dee Valladares",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 45,
+    "seasons": [
+      45,
+      50
+    ],
+    "bestFinish": 1,
+    "immunityWins": 2,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "drew-basile",
+    "name": "Drew Basile",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "emily-flippen",
+    "name": "Emily Flippen",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 45,
+    "seasons": [
+      45,
+      50
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "hannah-rose",
+    "name": "Hannah Rose",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "j-maya",
+    "name": "J. Maya",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "jake-okane",
+    "name": "Jake O'Kane",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "julie-alley",
+    "name": "Julie Alley",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 49
+  },
+  {
+    "id": "kaleb-gebrewold",
+    "name": "Kaleb Gebrewold",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "katurah-topps",
+    "name": "Katurah Topps",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "kellie-nalbandian",
+    "name": "Kellie Nalbandian",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "kendra-mcquarrie",
+    "name": "Kendra McQuarrie",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "sabiyah-broderick",
+    "name": "Sabiyah Broderick",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "sean-edwards",
+    "name": "Sean Edwards",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "sifu-alsup",
+    "name": "Sifu Alsup",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 45,
+    "seasons": [
+      45
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "ben-katzman",
+    "name": "Ben Katzman",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "bhanu-gopal",
+    "name": "Bhanu Gopal",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "charlie-davis",
+    "name": "Charlie Davis",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 46,
+    "seasons": [
+      46,
+      50
+    ],
+    "bestFinish": 2,
+    "immunityWins": 2,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "david-jelinsky",
+    "name": "David Jelinsky",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 21
+  },
+  {
+    "id": "hunter-mcknight",
+    "name": "Hunter McKnight",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 9,
+    "immunityWins": 1,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "jem-hussain-adams",
+    "name": "Jem Hussain-Adams",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "jess-chong",
+    "name": "Jess Chong",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "kenzie-petty",
+    "name": "Kenzie Petty",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 1,
+    "immunityWins": 1,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "liz-wilcox",
+    "name": "Liz Wilcox",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "maria-shrime-gonzalez",
+    "name": "Maria Shrime Gonzalez",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 5,
+    "immunityWins": 2,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "moriah-gaynor",
+    "name": "Moriah Gaynor",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "q-burdette",
+    "name": "Q Burdette",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 46,
+    "seasons": [
+      46,
+      50
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "randen-montalvo",
+    "name": "Randen Montalvo",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 40
+  },
+  {
+    "id": "soda-thompson",
+    "name": "Soda Thompson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "tevin-davis",
+    "name": "Tevin Davis",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "tiffany-nicole-ervin",
+    "name": "Tiffany Nicole Ervin",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 46,
+    "seasons": [
+      46,
+      50
+    ],
+    "bestFinish": 5,
+    "immunityWins": 2,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "tim-spicer",
+    "name": "Tim Spicer",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "venus-vafa",
+    "name": "Venus Vafa",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 46,
+    "seasons": [
+      46
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "andy-rueda",
+    "name": "Andy Rueda",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "anika-dhar",
+    "name": "Anika Dhar",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "aysha-welch",
+    "name": "Aysha Welch",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "caroline-vidmar",
+    "name": "Caroline Vidmar",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "gabe-ortis",
+    "name": "Gabe Ortis",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 9,
+    "immunityWins": 1,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "genevieve-mushaluk",
+    "name": "Genevieve Mushaluk",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 47,
+    "seasons": [
+      47,
+      50
+    ],
+    "bestFinish": 5,
+    "immunityWins": 1,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "jon-lovett",
+    "name": "Jon Lovett",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 41
+  },
+  {
+    "id": "kishan-patel",
+    "name": "Kishan Patel",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "kyle-ostwald",
+    "name": "Kyle Ostwald",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 8,
+    "immunityWins": 2,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "rachel-lamont",
+    "name": "Rachel LaMont",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 1,
+    "immunityWins": 4,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "rome-cooney",
+    "name": "Rome Cooney",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "sam-phalen",
+    "name": "Sam Phalen",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 2,
+    "immunityWins": 0,
+    "ageAtDebut": 24
+  },
+  {
+    "id": "sierra-wright",
+    "name": "Sierra Wright",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "sol-yi",
+    "name": "Sol Yi",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 43
+  },
+  {
+    "id": "sue-smey",
+    "name": "Sue Smey",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 3,
+    "immunityWins": 1,
+    "ageAtDebut": 58
+  },
+  {
+    "id": "teeny-chirichillo",
+    "name": "Teeny Chirichillo",
+    "aliases": [],
+    "gender": "NB",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "tiyana-hallums",
+    "name": "Tiyana Hallums",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "tk-foster",
+    "name": "TK Foster",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 47,
+    "seasons": [
+      47
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "bianca-roses",
+    "name": "Bianca Roses",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "cedrek-mcfadden",
+    "name": "Cedrek McFadden",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "charity-nelms",
+    "name": "Charity Nelms",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "chrissy-sarnowsky",
+    "name": "Chrissy Sarnowsky",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 54
+  },
+  {
+    "id": "david-kinne",
+    "name": "David Kinne",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "eva-erickson",
+    "name": "Eva Erickson",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 2,
+    "immunityWins": 0,
+    "ageAtDebut": 23
+  },
+  {
+    "id": "joe-hunter",
+    "name": "Joe Hunter",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 48,
+    "seasons": [
+      48,
+      50
+    ],
+    "bestFinish": 3,
+    "immunityWins": 5,
+    "ageAtDebut": 45
+  },
+  {
+    "id": "justin-pioppi",
+    "name": "Justin Pioppi",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "kamilla-karthigesu",
+    "name": "Kamilla Karthigesu",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 48,
+    "seasons": [
+      48,
+      50
+    ],
+    "bestFinish": 4,
+    "immunityWins": 2,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "kevin-leung",
+    "name": "Kevin Leung",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 33
+  },
+  {
+    "id": "kyle-fraser",
+    "name": "Kyle Fraser",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 48,
+    "seasons": [
+      48,
+      50
+    ],
+    "bestFinish": 1,
+    "immunityWins": 2,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "mary-zheng",
+    "name": "Mary Zheng",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 7,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "mitch-guerra",
+    "name": "Mitch Guerra",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "sai-hughley",
+    "name": "Sai Hughley",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "shauhin-davari",
+    "name": "Shauhin Davari",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 6,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "star-toomey",
+    "name": "Star Toomey",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "stephanie-berger",
+    "name": "Stephanie Berger",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 37
+  },
+  {
+    "id": "thomas-krottinger",
+    "name": "Thomas Krottinger",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 48,
+    "seasons": [
+      48
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 34
+  },
+  {
+    "id": "alex-moore",
+    "name": "Alex Moore",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 9,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "annie-davis",
+    "name": "Annie Davis",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 17,
+    "immunityWins": 0,
+    "ageAtDebut": 49
+  },
+  {
+    "id": "jake-latimer",
+    "name": "Jake Latimer",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 16,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "jason-treul",
+    "name": "Jason Treul",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 13,
+    "immunityWins": 0,
+    "ageAtDebut": 32
+  },
+  {
+    "id": "jawan-pitts",
+    "name": "Jawan Pitts",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 8,
+    "immunityWins": 0,
+    "ageAtDebut": 28
+  },
+  {
+    "id": "jeremiah-ing",
+    "name": "Jeremiah Ing",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 15,
+    "immunityWins": 0,
+    "ageAtDebut": 38
+  },
+  {
+    "id": "kristina-mills",
+    "name": "Kristina Mills",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 5,
+    "immunityWins": 0,
+    "ageAtDebut": 35
+  },
+  {
+    "id": "matt-williams",
+    "name": "Matt Williams",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 14,
+    "immunityWins": 0,
+    "ageAtDebut": 52
+  },
+  {
+    "id": "mc-chukwujekwu",
+    "name": "MC Chukwujekwu",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 10,
+    "immunityWins": 0,
+    "ageAtDebut": 29
+  },
+  {
+    "id": "nate-moore",
+    "name": "Nate Moore",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 11,
+    "immunityWins": 0,
+    "ageAtDebut": 47
+  },
+  {
+    "id": "nicole-mazullo",
+    "name": "Nicole Mazullo",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 18,
+    "immunityWins": 0,
+    "ageAtDebut": 26
+  },
+  {
+    "id": "rizo-velovic",
+    "name": "Rizo Velovic",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 49,
+    "seasons": [
+      49,
+      50
+    ],
+    "bestFinish": 4,
+    "immunityWins": 0,
+    "ageAtDebut": 25
+  },
+  {
+    "id": "sage-ahrens-nichols",
+    "name": "Sage Ahrens-Nichols",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 3,
+    "immunityWins": 0,
+    "ageAtDebut": 30
+  },
+  {
+    "id": "savannah-louie",
+    "name": "Savannah Louie",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 49,
+    "seasons": [
+      49,
+      50
+    ],
+    "bestFinish": 1,
+    "immunityWins": 3,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "shannon-fairweather",
+    "name": "Shannon Fairweather",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 12,
+    "immunityWins": 0,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "sophi-balerdi",
+    "name": "Sophi Balerdi",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 2,
+    "immunityWins": 1,
+    "ageAtDebut": 27
+  },
+  {
+    "id": "sophie-segreti",
+    "name": "Sophie Segreti",
+    "aliases": [],
+    "gender": "F",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 7,
+    "immunityWins": 2,
+    "ageAtDebut": 31
+  },
+  {
+    "id": "steven-ramm",
+    "name": "Steven Ramm",
+    "aliases": [],
+    "gender": "M",
+    "debutSeason": 49,
+    "seasons": [
+      49
+    ],
+    "bestFinish": 6,
+    "immunityWins": 1,
+    "ageAtDebut": 35
   }
 ]

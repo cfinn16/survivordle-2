@@ -11,7 +11,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "import:castaways": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-castaways.mts"
   },
   "dependencies": {
     "next": "16.4.6",

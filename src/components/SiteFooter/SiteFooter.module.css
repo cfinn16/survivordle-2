@@ -1,0 +1,16 @@
+.footer {
+  max-width: 64rem;
+  margin: 48px auto 0;
+  padding: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.footer p {
+  margin: 4px 0;
+}
+
+.footer a {
+  color: inherit;
+}
